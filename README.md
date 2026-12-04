@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |SUJAY PRIYAN K R | **Reg. No.:** | |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
